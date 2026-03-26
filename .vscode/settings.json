@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^\\$env:GIT_PAGER='cat'; git rev-list --count HEAD; git status -sb; git branch -vv; git remote -v$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
